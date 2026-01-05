@@ -1,0 +1,351 @@
+
+/* ABOUT SECTION START */
+.about_nav{
+    z-index: 100;
+}
+.about_nav.navbar.scrolled {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.about_nav.navbar.scrolled .nav-link {
+    color: #000 !important;
+}
+
+.about_nav.navbar.scrolled .logo_text {
+    color: #000 !important;
+}
+
+.about_nav.navbar.scrolled .nav-link:hover {
+    color: #333 !important;
+}
+.about_nav.navbar.scrolled .custom_icon{
+    color: #fff;
+    background-color: #000;
+}
+
+/* ABOUT */
+.about {
+    height: 100vh;
+    background-image: url('images/web-banner.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+    
+}
+/* Optional overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); 
+    z-index: 2;
+}
+
+/* White section */
+
+blockquote{
+    top: 70vh;
+    position: relative;
+    background: #fff;
+    z-index: 3;
+}
+
+.text_content{
+    letter-spacing: 0.1rem; 
+}
+.zoom-img {
+  transition: transform 0.4s ease;
+}
+
+.zoom-img:hover {
+  transform: scale(1.1);
+}
+
+
+/* ? MINISTERS SECTION */
+
+.minister_card{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #72b7f4;
+}
+.minister_card .minister_card_body{
+    width: 250px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #60a3df;
+}
+
+
+.minister_card .minister_card_body .minister_card_body_inner{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: flex;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    /* background: #4298e3; */
+}
+.minister_card .minister_card_body .minister_card_body_inner .img_mini{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+
+
+/* SECTION TWO ABOUT */
+.section_two_about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 15px solid #6c757d;
+    border-right: 15px solid transparent; 
+    z-index: 1;
+}
+.section_two_about .header {
+    position: absolute;
+    top: -5px;
+    left: 35px;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+.section_two_about .form-control:focus{
+    box-shadow: none;
+}
+/* ?CAROUSEL */
+
+.carousel_wrap {
+    height: 180px;
+    width: 100%;
+    overflow: hidden;
+    background: #000;
+}
+
+.carousel_wrap .about_carousel,
+.carousel_wrap .about_carousel .carousel-item,
+.carousel_wrap .about_carousel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ?ABOUT FOOTER */
+
+.about_footer {
+  background-color: #222; 
+  position: relative;
+  color: white;
+  overflow: hidden;
+  padding: 40px 0;
+}
+
+.about_footer::before {
+  content: "";
+  position: absolute;
+  top: -50px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 100px;
+  background-color: white; 
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  z-index: 1;
+}
+.about_footer .card-title{
+    position: relative;
+    display: inline-block;
+}
+.about_footer .card-title::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    left: 0;
+    height: 2px;
+    background: #ff0000;
+    bottom: -5px;
+    
+}
+.about_foot .nav .nav-link {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 12px;
+    transition: transform 0.4s ease;
+}
+
+.Copyright_footer .nav-link:hover,
+.about_foot .nav .nav-link:hover {
+    /* transform: scale(1.1); */
+    transform: translateY(-5px);
+    color: #6c757d;
+}
+
+.about_foot .nav .nav-link .link-deco {
+  display: inline-block;
+  width: 10px;
+  height: 4px;
+  border-radius: 6px;
+  background-color: #ff0000;
+  margin-right: 2px;
+  vertical-align: middle;
+}
+
+
+
+.zigzag {
+  display: block;
+  width: 100%;
+  height: 30px;
+  background: transparent;
+}
+
+.subscribe-form {
+  background: #6c757d;
+  padding: 2rem;
+  text-align: center;
+}
+
+.footer_text{
+    font-size: 14px;
+}
+
+/* ?COPY RIGHT SECTION  */
+.Copyright_footer .nav-link{
+    background: var(--red);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 5px;
+    font-size: 20px;
+    color: var(--white);
+    transition: transform 0.4s ease;
+}
+
+/* ?MINISTRY ABOUT */
+.about_ministry{
+    background-image: url('images/section-bg.jpg');
+}
+
+.about_btn{
+    position: relative;
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.about_btn::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ff0000;
+    left: 0;
+    bottom: -5px;
+    transition: all 0.3s ease-in-out;
+}
+.about_btn.active::after {
+    width: 100%;
+}
+
+
+.about_header{
+    font-weight: bold;
+    font-family: 'Staatliches', cursive;
+    font-size: 48px;
+    color: #212529;
+}
+.about_found{
+    font-weight: bold;
+    font-size: 48px;
+    color: #6c757d !important;
+    margin-bottom: -20px;
+    font-family: 'Staatliches', cursive;
+}
+.mission_header{
+    font-family: 'Open Sans', sans-serif;
+    color: #212529;
+    font-size: 32px;
+}
+
+
+
+
+.about_text_content{
+    letter-spacing: 1.6px;
+    font-size: 18px;
+    padding: 10px 40px;
+    color: #000;
+}
+.about_text_conten{
+    letter-spacing: 1.6px;
+    font-size: 18px;
+    color: #fff;
+    padding: 20px;
+}
+
+.about_grey{
+    background-color: #343a40 !important;
+}
+.mandate p{
+    font-size: 15px;
+}
+
+
+/* about_foot */
+.about_ministry .about_foot{
+    background: #333;
+    z-index: 100;
+    position: relative;
+    width: 100%;
+}
+
+
+.about_ministry .about_foot .nav-link{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 100;
+    position: relative;
+}
+.copyright_nav .nav-link::after,
+.about_ministry .about_foot .nav-link::after{
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ff0000;
+    left: 0;
+    bottom: -5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.copyright_nav .nav-link:hover::after,
+.about_foot .nav-link:hover::after{
+    width: 100%;
+}
+.about_foot .nav-link:hover{
+    /* color: #ff0000; */
+    transition: all 0.3s ease-in-out;
+} 
+
+

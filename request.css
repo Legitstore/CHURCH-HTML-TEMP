@@ -1,0 +1,145 @@
+.req_wrap{
+    height: 100vh;
+    overflow: hidden;
+}
+.swiper-wrapper {
+    position: relative;
+    height: auto;
+    perspective: 1000px;
+    /* overflow: hidden; */
+}
+.pray_home{
+    position: relative;
+    height: 40vh;
+    background-image: url('images/give.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+} 
+.pray_home_text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 40%;
+}
+
+
+
+.req_wrap .text{
+    font-size: 20px;
+    color: black;
+    padding-bottom: 10px;
+}
+.req_wrap .input_box{
+    width: 100%;
+    padding: 10px 15px 10px 0;
+    border: 0;
+    color: #0a58ca;
+    outline: none;
+    font-size: 20px;
+    border-radius: 8px;
+    border-bottom: 2px solid #0d6efd;
+    background: transparent;
+}
+.req_wrap textarea{
+    resize: none;
+    padding: 15px;
+}
+.req_wrap textarea::-webkit-scrollbar{
+    width: 0;
+}
+.req_wrap .input_box:focus{
+    outline: none;
+    box-shadow: none;
+}
+.req_wrap .input_box::placeholder{
+    color: rgb(10, 88, 202,0.4);
+}
+
+.req_wrap small{
+    font-size: 10px;
+    color: #000;
+    padding: 0;
+}
+
+
+.error-msg {
+  display: none;
+}
+
+.error-msg.visible {
+  display: block;
+}
+
+.btn_wrap {
+    display: block;
+}
+.btn_wrap_small {
+    display: none;
+}
+
+
+/* Base swiper card setup */
+.change_bg {
+    position: absolute;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(100%) rotateX(90deg);
+    backface-visibility: hidden;
+    transition: all 0.6s ease;
+    z-index: 0;
+    pointer-events: none;
+    padding: 0;
+}
+
+/* The currently active card */
+.change_bg.active {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+    z-index: 2;
+    pointer-events: auto;
+}
+
+input.is-invalid {
+    border: 2px solid #dc3545; 
+    outline: none;
+}
+
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: rotateY(-90deg) scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: rotateY(0) scale(1);
+    }
+}
+
+@keyframes slideOutLeft {
+    from {
+        opacity: 1;
+        transform: rotateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: rotateY(90deg) scale(0.9);
+    }
+}
+
+.slide-in-right {
+    animation: slideInRight 0.3s ease forwards;
+}
+
+.slide-out-left {
+    animation: slideOutLeft 0.3s ease forwards;
+} 

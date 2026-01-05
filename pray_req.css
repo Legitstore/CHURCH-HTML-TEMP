@@ -1,0 +1,126 @@
+
+
+
+.prayer_wrap .pray_home{
+    position: relative;
+    height: 40vh;
+    background-image: url('images/give.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.prayer_wrap .pray_home .pray_home_text{
+    position: absolute;
+    bottom: 1%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: #fff;
+    z-index: 100;
+}
+
+/* Wrapper that holds all the swiper cards */
+.swiper-wrapper {
+    position: relative;
+    height: 100vh;
+    perspective: 1000px;
+    overflow: hidden;
+}
+
+
+/* Base swiper card setup */
+.swipper {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    /* transform: translateY(100%) rotateX(60deg); from the top*/ 
+    transform: translateX(-100%); /* slide from left */
+    backface-visibility: hidden;
+    transition: all 0.5s ease;
+    z-index: 0;
+    pointer-events: none;
+    padding: 0;
+}
+
+/* The currently active card */
+.swipper.active {
+    opacity: 1;
+    /* transform: translateY(0) rotateX(0); from the top*/
+    transform: translateX(0); /* slide into view */
+    z-index: 2;
+    pointer-events: auto;
+}
+
+.input_box.is-invalid {
+  border: 2px solid #dc3545; 
+}
+
+
+.error-msg {
+  display: none;
+}
+
+.error-msg.visible {
+  display: block;
+}
+
+
+
+.swipper .text{
+    font-size: 20px;
+    color: black;
+    padding-bottom: 10px;
+}
+.swipper .input_box{
+    width: 100%;
+    padding: 10px 15px 10px 0;
+    border: 0;
+    color: #51585e;
+    outline: none;
+    font-size: 20px;
+    border-radius: 8px;
+    border-bottom: 2px solid #51585e;
+    background: transparent;
+}
+.swipper textarea{
+    resize: none;
+    padding: 15px;
+    max-height: 200px;
+}
+.swipper textarea::-webkit-scrollbar{
+    width: 0;
+}
+.swipper .input_box:focus{
+    outline: none;
+    box-shadow: none;
+}
+.swipper .input_box::placeholder{
+    /* color: rgb(10, 88, 202,0.4); */
+    color: rgb(81, 88, 94, 0.4);
+}
+
+.swipper small{
+    font-size: 10px;
+    color: #000;
+    padding: 0;
+}
+
+
+/* .swipper .btn_wrap {
+    display: block;
+}
+.swipper .btn_wrap_small {
+    display: none;
+} */
+
+
+.swipper .btn_wrap {
+    display: block;
+}
+.swipper .btn_wrap_small {
+    display: none;
+}
+

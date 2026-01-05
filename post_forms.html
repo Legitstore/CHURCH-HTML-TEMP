@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Forms Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <!-- BOOSTRAP ICON CDN -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CUSTOM CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="giving.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="sermons.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="prayer_request.css">
+    <link rel="stylesheet" href="post_form.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom_navbar about_nav fixed-top z-3">
+        <div class="container-lg">
+            <a class="navbar-brand" href="index.html">
+                <div class="d-flex align-items-center">
+                    <img src="images/lfc_logo.png" class="logo_img d-none d-md-block">
+                    <div class="d-flex flex-column">
+                        <span class="logo_text">winners' chapel int'l</span>
+                        <span class="logo_text" style="margin-top: -13px;">ovwor</span>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="custom_icon text-uppercase fs-6 fw-bold p-2 rounded-2">
+                    Menu
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <li><a class="dropdown-item" href="about.html">Ministry Ovwor</a></li>
+                            <li><a class="dropdown-item" href="ministry.html">Ministry Int'l</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">The Mandate</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="sermons.html">Media Center</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Giving
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <!-- <li><a class="dropdown-item" href="#">Charity</a></li> -->
+                            <li><a class="dropdown-item" href="giving.html">Online Giving</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">Wofbi</a>
+                    </li> -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="post_forms.html">Post</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--  -->
+    <section class="post_form about pt-5" id="post_form">
+        <article>
+        <div class="container-lg">
+            <div class="form_wrap">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12 col-md-9">
+                        <div class="row g-1 ">
+
+                            <!-- ? RIGHT SIDE -->
+                            <div class="col-md-5 col-sm-12">
+                                <div class="card" style="height: 100vh;">
+                                    <div class="card-header text-capitalize text-center fs-4">Select Form To Post</div>
+                                    <div class="card-body ">
+                                        <div class="row justify-content-center align-items-center g-2">
+                                            <div class="col-md-5 mb-3">
+                                                <div class="w-100">
+                                                    <a href="#" data-target="car_btn" class="btn btn-outline-secondary w-100">
+                                                        Carousel Form
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <div class="">
+                                                    <a href="#" data-target="about_text_btn" class="btn btn-outline-secondary w-100">
+                                                        About Text Form
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <div class="w-100">
+                                                    <a href="#" data-target="about_img_btn" class="btn btn-outline-secondary w-100">
+                                                        About Image Form
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            
+
+                                            <div class="col-md-5 mb-3">
+                                                <div class="">
+                                                    <a href="#" data-target="sermon_aud_btn" class="btn btn-outline-secondary w-100">
+                                                        Sermon Audio Form
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-5 mb-3">
+                                                <div class="">
+                                                    <a href="#" data-target="sermon_yt_btn" class="btn btn-outline-secondary w-100">
+                                                        Sermon YT Form
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- ! LEFT SIDE -->
+                            <div class="col-md-7 col-sm-12">
+
+                                <div class="card card_content" id="" style="height: 100vh; display: block;">
+                                    <div class="card-body">
+                                        <h1 class="display-1">Heading</h1>
+                                        
+                                    </div>
+                                </div>
+
+                                <!-- ? CAROUSEL FORM -->
+                                <div class="card card_content" id="car_btn" style="height: 100vh; display: none;">
+                                    <div class="card-body">
+                                        <form action="#" method="post">
+                                            <h1 class="display-3">CAROUSEL FORM</h1>
+                                            <input type="text" name="" id="">
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <!-- ?ABOUT IMG FORM -->
+                                <div class="card card_content" id="about_img_btn" style="height: 100vh; display: none;">
+                                    <div class="card-body">
+                                        <form action="#" method="post">
+                                            <h1 class="display-3">ABOUT IMG</h1>
+                                            
+                                            <input type="text" name="" id="">
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <!-- ?ABOUT TEXT FORM -->
+                                <div class="card card_content" id="about_text_btn" style="height: 100vh; display: none;">
+                                    <div class="card-body">
+                                        <form action="#" method="post">
+                                            <h1 class="display-3">ABOUT TEXT</h1>
+                                            <input type="text" name="" id="">
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <!-- ?SERMON AUDIO FORM -->
+                                <div class="card card_content" id="sermon_aud_btn" style="height: 100vh; display: none;">
+                                    <div class="card-body">
+                                        <form action="#" method="post">
+                                            <h1 class="display-3">ADUIO SERMON</h1>
+                                            <input type="text" name="" id="">
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <!-- ?SERMON YOUTUBE FORM -->
+                                <div class="card card_content" id="sermon_yt_btn" style="height: 100vh; display: none;">
+                                    <div class="card-body">
+                                        <form action="#" method="post">
+                                            <h1 class="display-3">YOUTUBE SERMON</h1>
+                                            <input type="text" name="" id="">
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </article>
+    </section>
+
+    <!-- ? WHATSAPP CHAT -->
+    <div class="fixed-bottom">
+        <div class="chat_chat"
+            onclick="window.open('https://wa.me/+2348028619146?text=I\'m%20interested%20in%20your%20church%20service', '_blank')">
+            <i class="bi bi-chat-heart"></i>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    // Select all the <a> buttons with data-target
+    const buttons = document.querySelectorAll('a[data-target]');
+    // Select all the .card_content blocks
+    const cards = document.querySelectorAll('.card_content');
+
+    buttons.forEach(function (button) {
+        button.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            // Get target ID from data-target
+            const targetId = this.getAttribute('data-target');
+
+            // Loop through all cards
+            cards.forEach(function (card) {
+                // If card id matches targetId, show it
+                if (card.id === targetId) {
+                    card.style.display = 'block';
+                } else {
+                    // Otherwise hide
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+});
+</script>
+
+
+
+</body>
+
+</html>

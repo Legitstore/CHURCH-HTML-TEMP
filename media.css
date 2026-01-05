@@ -1,0 +1,276 @@
+
+/* !MEDIA QUERY SECTION */
+
+@media(max-width: 1200px) {
+   
+}
+
+@media(max-width: 992px){
+    .custom_navbar .navbar-collapse{
+        top: 90%; right: 0;
+        width: 200px; 
+        position: absolute;
+        transition: 0.9s ease;
+    }
+    .custom_navbar .nav-link{
+        z-index: 10;
+        padding: 10px;        
+        margin-bottom: 5px;
+        background: rgb(147, 144, 144, 0.25);
+    }
+    .custom_navbar .nav-link::after {
+        background: none;
+    }
+    .custom_navbar .nav-link:hover {
+        color: #ccc;
+    }
+    /* ?CAROUSEL */
+    .custom_carousel .carousel-item {
+        height: 100vh;
+        width: 100%;
+    }
+     .custom_carousel  .carousel-caption {
+        top: 40%;
+    }
+     .custom_carousel  .carousel-caption .carousel_text {
+        font-size: 35px;
+    }
+
+     .carousel_wrap {
+        height: 150px;
+        width: 100%;
+    }
+
+    
+    /* ?CONTACT  */
+    .contact_home_text {
+        margin-top: -10%;
+    }
+
+
+    .contact_home_text {
+        text-align: center;
+    }
+
+    .contact_footer_inner {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column-reverse;
+    }
+
+    .contact_navbar button {
+        background: #ff0000;
+        color: #fff;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+
+
+    .contact_navbar button .bars {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        height: auto;
+        gap: 15px
+    }
+
+    .contact_navbar button .bars span {
+        display: block;
+        height: 2px;
+        background-color: white;
+    }
+
+    /* Top dot aligned right */
+    .contact_navbar button .bars .dot1 {
+        align-self: flex-end;
+        width: 15px;
+        margin-bottom: -10px;
+        margin-right: 3px;
+    }
+
+    /* Middle dot centered (default) */
+    .contact_navbar button .bars .dot2 {
+        align-self: center;
+        width: 25px;
+        margin-bottom: -10px;
+    }
+
+    /* Bottom dot aligned left */
+    .contact_navbar button .bars .dot3 {
+        align-self: flex-start;
+        width: 15px;
+        margin-left: 3px;
+    }
+
+    .custom-container {
+        max-width: 900px;
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    
+    .contact_navbar .navbar-collapse{
+        top: 90%; right: 0;
+        width: 200px; 
+        position: absolute;
+        transition: 0.9s ease;
+    }
+    .contact_navbar .nav-link{
+        z-index: 10;
+        padding: 10px;   
+        color: #fff;     
+        margin-bottom: 5px;
+        background: rgb(147, 144, 144, 0.5);
+    }
+    /* GIVING */
+    .give_wrapper button {
+        font-size: 12px;
+    }
+
+    .top_section {
+        overflow-x: auto;
+    }
+
+    .top_section::-webkit-scrollbar {
+        width: 0;
+    }
+    /* .sidebar .nav_item .nav-link .nav_icon{
+        font-size: px;
+        text-align: center;
+    } */
+    .sidebar .nav_item .nav-link .nav_text{
+        font-size: 11px;
+        padding-left: 0;
+        /* display: none; */
+    }
+    .sidebar .user_board .user_img_txt{
+        font-size: 12px;
+        font-weight: 300;
+    }
+    .sidebar .user_board .img_wrap{
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 768px){
+    /* ? CAROUSEL  */
+    .custom_carousel .carousel-caption .carousel_text {
+        font-size: 30px;
+    }
+    /* ABOUT */
+    .sermons,
+    .about {
+        background-attachment: scroll;
+    }
+    .tab-wrapper{
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+    .tab-wrapper > * {
+        flex: 0 0 auto; 
+    }
+
+    .about_nav .navbar-collapse,
+    .main_navbar .navbar-collapse {
+        top: 90%;
+    }
+    .logo_text {
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+    .about_header,
+    .about_found{
+        font-size: 30px;
+    }
+    .sunday_sermon h1{
+        font-size: 40px;
+    }
+
+    .sidebar-show {
+        display: block !important;
+        position: absolute; 
+        z-index: 999;
+        background: #2c3e50; 
+        height: 100vh;
+        top: 0;
+        left: 0;
+        transition: background 0.9s ease;
+        width: 40%;
+    }
+    .rightbar{
+        width: 100%;  
+    }
+    .sidebar .user_board .img_wrap{
+        display: inline-block;
+    }
+    .sidebar .nav_item .nav-link .nav_text{
+        font-size: 14px;
+        padding-left: 5px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    /* ? CAROUSEL  */
+    .custom_carousel .carousel-caption {
+        top: 50%;
+    } 
+    .custom_carousel .carousel-caption .carousel_text {
+        font-size: 20px;
+    }
+
+    .ministers_about{
+        margin-top: 30%;
+    }
+    .contact_footer_inner .nav-link{
+        font-size: 11px;
+    }
+    .about_inner h1{
+        font-size: 20px;
+    }
+    .about_inner p{
+        font-size: 14px;
+    }
+    .sunday_sermon h1{
+        font-size: 25px;
+    }
+
+    .swipper{
+        padding: 0 5%;
+    }
+
+    
+
+    .swipper .btn_wrap {
+        display: none !important;
+    }
+    .swipper .btn_wrap_small {
+        display: block !important;
+    }
+    .sidebar-show {
+        width: 60%;
+    }
+    
+
+}
+
+@media (max-width: 400px) {  
+    /* ? CAROUSEL  */
+    .custom_carousel .carousel-caption {
+        top: 45%;
+    } 
+    .custom_carousel .carousel-caption .carousel_text {
+        font-size: 18px;
+    }
+    .sidebar-show {
+        width: 100%;
+    }
+    
+}

@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <!-- BOOSTRAP ICON CDN -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CUSTOM CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="giving.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="sermons.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="prayer_request.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <!-- LOGGING SECTION -->
+    <div class="modal" id="loginModal">
+        <div class="card m-auto login-card modal-card border-0 rounded-0 shadow " style="display: block;">
+            <div class="d-flex align-items-center justify-content-between card-header">
+                <h3 class="">Login Details</h3>
+                <a href="javascript:void(0);" onclick="window.history.back();" class="btn btn-sm btn-danger  px-4 close-modal">
+                    <span class="bi bi-x-lg"></span>
+                </a>
+            </div>
+            <div class="card-body">
+                <div class="card-body">
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <span>Username</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your username" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+
+                        <div class="mb-3 w-100">
+                            <button type="submit" class="w-100 btn btn-secondary">
+                                Login
+                            </button>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-secondary">
+                                Don't have an account? 
+                                <a href="#" class="" id="switchToSignup">Sign Up</a>
+                            </span>
+                            <a href="" class="float-end" onclick="event.stopPropagation();">Forget Password</a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="card m-auto signup-card modal-card border-0 rounded-0 shadow " style="display: none;">
+            <div class="d-flex align-items-center justify-content-between card-header">
+                <h3 class="">Sign Up</h3>
+                
+                <!-- <button type="button" class="btn btn-sm btn-danger px-4 close-modal">
+                    <span class="bi bi-x-lg"></span>
+                </button> -->
+                <a href="javascript:void(0);" class="btn btn-sm btn-danger px-4 close-modal">
+                    <span class="bi bi-x-lg"></span>
+                </a>
+
+            </div>
+            <div class="card-body">
+                <div class="card-body">
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <span>First Name</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your first name" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Last Name</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your first name" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>retype Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+
+                        <div class="mb-3 w-100">
+                            <button type="submit" class="w-100 btn btn-secondary">
+                                Create Account
+                            </button>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-secondary">
+                                Already have an account? 
+                                <a href="#" class="" id="switchToLogin">Login</a>
+                            </span>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom_navbar about_nav fixed-top z-3">
+        <div class="container-lg">
+            <a class="navbar-brand" href="index.html">
+                <div class="d-flex align-items-center">
+                    <img src="images/lfc_logo.png" class="logo_img d-none d-md-block">
+                    <div class="d-flex flex-column">
+                        <span class="logo_text">winners' chapel int'l</span>
+                        <span class="logo_text" style="margin-top: -13px;">ovwor</span>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="custom_icon text-uppercase fs-6 fw-bold p-2 rounded-2">
+                    Menu
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <li><a class="dropdown-item" href="about.html">Ministry Ovwor</a></li>
+                            <li><a class="dropdown-item" href="ministry.html">Ministry Int'l</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">The Mandate</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="sermons.html">Media Center</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Giving
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <!-- <li><a class="dropdown-item" href="#">Charity</a></li> -->
+                            <li><a class="dropdown-item" href="giving.html">Online Giving</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">Wofbi</a>
+                    </li> -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" id="btnOpenLoginForm"  href="">Login Forms</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ? ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="overlay"></div>
+        <blockquote class="">
+
+            <div class="py-3 text-center text-uppercase " style="background: #ccc;">
+                <h2 class="fs-3 fw-bold">about us</h2>
+            </div>
+
+
+
+            <div class="container-lg pt-3">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12 col-md-10 col-sm-11 bg-light">
+
+
+                        <div class="p-3 pb-2">
+                            <h4 class="text-capitalize fw-bold text-dark">Welcome to Winners Chapel International ovwor!
+                            </h4>
+                        </div>
+
+
+                        <div class="row g-1">
+                            <div class="col-md-8 col-sm-12">
+                                <div class="card rounded-0 border-0 mb-md-5">
+                                    <div class="card-body">
+                                        <div class="text_wrap pb-5">
+                                            <p class="text_content text-muted" align="justify">
+                                                It is my privilege to welcome you to the Winners Chapel Charlotte
+                                                Website; the
+                                                home
+                                                of the sent word, the right word and the word in season. Charlotte is a
+                                                branch
+                                                of
+                                                the Living Faith Church Worldwide where <code
+                                                    class="fw-bold">Dr. David Oyedepo </code> is the
+                                                Presiding Bishop.
+                                            </p>
+
+                                            <p class="text_content text-muted" align="justify">
+                                                Our vision, as delivered to the Presiding Bishop, Dr. David Oyedepo, is
+                                                to
+                                                preach
+                                                the Word of Faith, liberating men everywhere from every oppression of
+                                                the devil.
+                                            </p>
+
+                                            <p class="text_content text-muted" align="justify">
+                                                I am persuaded that your being here today was orchestrated by God and
+                                                God DOES
+                                                NOT
+                                                make mistakes. My prayer is that whether you are just visiting,
+                                                requesting
+                                                information or seeking a complete turnaround intervention, your purpose
+                                                for the
+                                                visit will not be truncated in Jesus name.
+                                            </p>
+
+                                            <p class="text_content text-muted" align="justify">
+                                                We are glad you have come to this website because we know your life will
+                                                never
+                                                be
+                                                the same again. Take time to browse through the site and we know it
+                                                would be a
+                                                blessing to you. Please join us for any one of our weekly services and,
+                                                as you
+                                                come,
+                                                God will meet you at every point of your need.
+                                            </p>
+
+                                            <p class="text_content text-muted" align="justify">
+                                                We look forward to seeing you soon.
+                                                <br>Remain blessed
+                                            </p>
+
+                                            <p class="text_content text-muted" align="justify">
+                                                <b>Felix Itsekiri</b>
+                                                <br>Resident Pastor
+                                            </p>
+                                        </div>
+
+                                        <!-- ?ELDERS -->
+                                        <div class="about_members mb-5">
+                                            <div class="text-center">
+                                                <mark class="text-center text-uppercase fs-4 fw-bold"
+                                                    style="letter-spacing: 0.1rem;">
+                                                    MEET OUR ELDERS
+                                                </mark>
+                                            </div>
+
+                                            <div class="pt-4 pb-5">
+
+                                                <div class="row g-3 justify-content-center">
+
+                                                    <div class="col-lg-6 col-md-8 col-sm-8 mb-1">
+                                                        <div class="card zoom-img shadow overflow-hidden border-0"
+                                                            style="height: 200px;">
+                                                            <div class="row g-0 h-100">
+
+                                                                <div class="col-6 ">
+                                                                    <img src="images/user.jfif"
+                                                                        class="img-fluid rounded-start h-100 w-100 object-fit-cover"
+                                                                        style="height: 100%; width: auto; object-fit: cover;">
+                                                                </div>
+
+                                                                <div class="col-6">
+                                                                    <div
+                                                                        class="card-body  d-flex flex-column justify-content-center  text-center my-auto h-100">
+                                                                        <h5 class="card-title text-secondary fw-bold">
+                                                                            Gavin Eddy
+                                                                        </h5>
+                                                                        <p class="card-text">Elder</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-6 col-md-8 col-sm-8 mb-1">
+                                                        <div class="card zoom-img shadow overflow-hidden border-0"
+                                                            style="height: 200px;">
+                                                            <div class="row g-0 h-100">
+                                                                <div class="col-6 ">
+                                                                    <img src="images/user1.jfif"
+                                                                        class="img-fluid rounded-start h-100 w-100 object-fit-cover"
+                                                                        style="height: 100%; width: auto; object-fit: cover;">
+                                                                </div>
+
+                                                                <div class="col-6">
+                                                                    <div
+                                                                        class="card-body  d-flex flex-column justify-content-center  text-center my-auto h-100">
+                                                                        <h5 class="card-title text-secondary fw-bold">
+                                                                            Eddy
+                                                                            Imhanguelo</h5>
+                                                                        <p class="card-text">Elder</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-lg-6 col-md-8 col-sm-8 mb-1">
+                                                        <div class="card zoom-img shadow overflow-hidden border-0"
+                                                            style="height: 200px;">
+                                                            <div class="row g-0 h-100">
+                                                                <div class="col-6 ">
+                                                                    <img src="images/user1.jfif"
+                                                                        class="img-fluid rounded-start h-100 w-100 object-fit-cover"
+                                                                        style="height: 100%; width: auto; object-fit: cover;">
+                                                                </div>
+
+                                                                <div class="col-6">
+                                                                    <div
+                                                                        class="card-body  d-flex flex-column justify-content-center  text-center my-auto h-100">
+                                                                        <h5 class="card-title text-secondary fw-bold">
+                                                                            Tara Eddy
+                                                                        </h5>
+                                                                        <p class="card-text">Elder</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+
+                                                    <div class="col-lg-6 col-md-8 col-sm-8 mb-1">
+                                                        <div class="card zoom-img shadow overflow-hidden border-0"
+                                                            style="height: 200px;">
+                                                            <div class="row g-0 h-100">
+                                                                <div class="col-6 ">
+                                                                    <img src="images/user.jfif"
+                                                                        class="img-fluid rounded-start h-100 w-100 object-fit-cover"
+                                                                        style="height: 100%; width: auto; object-fit: cover;">
+                                                                </div>
+
+                                                                <div class="col-6">
+                                                                    <div
+                                                                        class="card-body  d-flex flex-column justify-content-center  text-center my-auto h-100">
+                                                                        <h5 class="card-title text-secondary fw-bold">
+                                                                            Hope
+                                                                            Imhanguelo</h5>
+                                                                        <p class="card-text">Elder</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="about_members about_members_minister">
+                                            <div class="text-center">
+                                                <mark class="text-center text-uppercase fs-4 fw-bold"
+                                                    style="letter-spacing: 0.1rem;">
+                                                    Ministers
+                                                </mark>
+                                            </div>
+
+                                            <div class="pt-4 pb-5">
+
+                                                <div class="row g-3 justify-content-center">
+
+                                                    <div class="col-md-6 col-sm-6 mb-1">
+                                                        <div
+                                                            class="card bg-transparent overflow-hidden border-0  d-flex align-items-center flex-column">
+                                                            <div class="shadow minister_card">
+                                                                <div class="cad-body minister_card_body zoom-img">
+                                                                    <div class="minister_card_body_inner">
+                                                                        <img src="images/pastor1.jpg" alt=""
+                                                                            class="w-100 h-100 img_mini zoom-img">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="py-3">
+                                                                <h5 class="fw-bold card-title text-secondary">Flex
+                                                                    Itsekeri</h5>
+                                                                <p class="card-text">Resident Pastor</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-md-6 col-sm-6 mb-1">
+                                                        <div
+                                                            class="card bg-transparent overflow-hidden border-0  d-flex align-items-center flex-column">
+                                                            <div class="shadow minister_card">
+                                                                <div class="cad-body minister_card_body zoom-img">
+                                                                    <div class="minister_card_body_inner">
+                                                                        <img src="images/user.jfif" alt=""
+                                                                            class="w-100 h-100 img_mini zoom-img">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="py-3">
+                                                                <h5 class="fw-bold card-title text-secondary">Samuel Eto
+                                                                </h5>
+                                                                <p class="card-text">Assistant Pastor</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="col-md-6 col-sm-6 mb-1">
+                                                        <div
+                                                            class="card bg-transparent overflow-hidden border-0 d-flex align-items-center flex-column">
+                                                            <div class="shadow minister_card">
+                                                                <div class="cad-body minister_card_body zoom-img">
+                                                                    <div class="minister_card_body_inner">
+                                                                        <img src="images/user.jfif" alt=""
+                                                                            class="w-100 h-100 img_mini zoom-img">
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="py-3">
+                                                                <h5 class="fw-bold card-title text-secondary">Flex Eto
+                                                                </h5>
+                                                                <p class="card-text">Deacon</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ? SECTION 2 -->
+                            <div class="col-md-4 col-sm-12">
+                                <div class="card border-0 bg-transparent">
+                                    <div class="card-body">
+                                        <div class="row g-5">
+                                            <div class="col-12 border-bottom">
+                                                <div class="section_two_about position-relative p-3 ">
+                                                    <h2 class="header">Search</h2>
+                                                    <div class="mt-3">
+                                                        <form action="#" class="" method="post">
+                                                            <div class="input-group">
+                                                                <input type="search" class="form-control"
+                                                                    placeholder="Search">
+                                                                <button type="button"
+                                                                    class="input-group-text btn btn-secondary">Search</button>
+                                                            </div>
+
+
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12 border-bottom">
+                                                <div class="section_two_about position-relative p-3 ">
+                                                    <h2 class="header">Weekly Activities/ Programmes</h2>
+                                                    <div class="mt-3">
+                                                        <sup class="">
+                                                            Worship with us at No 35 Ilaro Road, Ovwor-Olomu, Ughelli
+                                                            South,
+                                                        </sup>
+                                                        <div class="my-2">
+                                                            <small class="">
+                                                                <small class="fw-bold pe-1">Sunday : </small> 9<sup
+                                                                    class="">AM
+                                                                </sup> - 12:30<sup class="">PM</sup>
+                                                            </small>
+                                                        </div>
+                                                        <div class="my-2">
+                                                            <small class="">
+                                                                <small class="fw-bold pe-1">Wednesday : </small> 5<sup
+                                                                    class="">PM </sup> - 6:30<sup class="">PM</sup>
+                                                            </small>
+                                                        </div>
+                                                        <div class="my-2">
+                                                            <small class="">
+                                                                <small class="fw-bold pe-1">Saturday : Home Cell</small>
+                                                                5<sup class="">PM </sup> - 6:30<sup class="">PM</sup>
+                                                            </small>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12  border-bottom">
+                                                <div class="section_two_about position-relative p-3">
+                                                    <h2 class="header">christian quotes</h2>
+                                                    <div class="mt-4">
+                                                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi
+                                                        iure ut
+                                                        libero ex. Perferendis, ipsa eligendi, ratione sapiente deserunt
+                                                        inventore saepe quos eveniet repellendus voluptas dolorum atque
+                                                        accusamus! Amet, hic!
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-12  border-bottom">
+                                                <div class="section_two_about position-relative p-3">
+                                                    <h2 class="header">lessons categories</h2>
+                                                    <div class="mt-4">
+                                                        <form action="#" method="post">
+                                                            <div class="my-2">
+                                                                <select class="form-select" required>
+                                                                    <option selected disabled value="">Select Category
+                                                                    </option>
+                                                                    <option>Prayers</option>
+                                                                    <option>Sunday Teaching</option>
+                                                                    <option>Baptism</option>
+                                                                    <option>Believers Foundation Class</option>
+                                                                </select>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+                                            <div class="col-12  border-bottom d-none d-lg-block">
+                                                <div class="section_two_about position-relative p-3">
+                                                    <h2 class="header">Prayers</h2>
+
+                                                    <div class="mt-4 carousel_wrap">
+
+                                                        <div id="carouselExampleInterval"
+                                                            class="carousel slide about_carousel"
+                                                            data-bs-ride="carousel">
+                                                            <div class="carousel-inner">
+                                                                <div class="carousel-item active"
+                                                                    data-bs-interval="3000">
+                                                                    <img src="prayers/prayer 1.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                                <div class="carousel-item" data-bs-interval="2000">
+                                                                    <img src="prayers/prayer 2.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                                <div class="carousel-item">
+                                                                    <img src="prayers/prayer 3.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                                <div class="carousel-item" data-bs-interval="2000">
+                                                                    <img src="prayers/prayer 4.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                                <div class="carousel-item">
+                                                                    <img src="prayers/prayer 5.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                                <div class="carousel-item">
+                                                                    <img src="prayers/prayer 6.jpg"
+                                                                        class="d-block w-100" alt="...">
+                                                                </div>
+                                                            </div>
+                                                            <button class="carousel-control-prev" type="button"
+                                                                data-bs-target="#carouselExampleInterval"
+                                                                data-bs-slide="prev">
+                                                                <span class="carousel-control-prev-icon"
+                                                                    aria-hidden="true"></span>
+                                                                <span class="visually-hidden">Previous</span>
+                                                            </button>
+                                                            <button class="carousel-control-next" type="button"
+                                                                data-bs-target="#carouselExampleInterval"
+                                                                data-bs-slide="next">
+                                                                <span class="carousel-control-next-icon"
+                                                                    aria-hidden="true"></span>
+                                                                <span class="visually-hidden">Next</span>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        <!-- ? MISSION STATEMENT -->
+                        <div class="mission_statement  mb-5">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-12 col-md-9  col-sm-10">
+                                    <div class="">
+                                        <div class="border-bottom text-center pt-3">
+                                            <h2 class="text-center mission_header">MISSION STATEMENT</h2>
+                                        </div>
+                                        <div class="my-3 mandate">
+                                            <p class="">Our Mandate for ministry was received from the LORD Himself in
+                                                an
+                                                18-hour
+                                                vision. During this vision, a commission was received from the LORD to
+                                                liberate
+                                                mankind
+                                                in all facets of human existence, to restore broken destinies, and to
+                                                bring
+                                                healing to
+                                                the sick and brokenhearted.</p>
+                                        </div>
+
+                                        <div class="py-4">
+                                            <div class="fw-bold">This was the Divine mandate received from the LORD:
+                                            </div>
+
+                                            <p class="pt-3">“The hour has come to liberate the world from all
+                                                oppressions of the
+                                                devil
+                                                through the preaching of the word of faith, and I am sending you to
+                                                undertake
+                                                this
+                                                task.”</p>
+                                        </div>
+
+                                        <div class="pt-">
+                                            <p class="">Today, testimonies of liberation through our messages, books,
+                                                tapes,
+                                                magazines
+                                                and other periodicals are most humbling. The word of faith is working
+                                                like fire
+                                                for the
+                                                liberation of mankind across the nations.</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- !ABOUT FOOTER -->
+            <div class="about_footer">
+                <div class="container-lg">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-12 col-md-10 col-sm-11">
+
+                            <div class="row mt-5">
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white ">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">usueful link</h5>
+                                            <div class="mt-3 about_foot">
+                                                <nav class="nav flex-column">
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        Winners’ Chapel Int'l Ovwor
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        international headquarters
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        bishop david oyedepo
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        bishop david abioye
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        paster faith a. oyedepo
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        downloads
+                                                    </a>
+
+                                                </nav>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white text-start">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">contact info</h5>
+                                            <div class="mt-3">
+                                                <div class="d-flex flex-column">
+                                                    <p class="footer_text">
+                                                        <b>Address:</b>
+                                                        <span class="">Oleh-Okpari-Warri Rd Ovwo, Delta</span>
+                                                    </p>
+                                                    <p class="footer_text">
+                                                        <b>Phone:</b>
+                                                        <span class=""> 2347012345678</span>
+                                                    </p>
+                                                    <h5 class="fw-bold">Worship with us on:</h5>
+                                                    <p class="footer_text">
+                                                        <b>Sunday Service: </b>
+                                                        <span class="">9am</span>
+                                                    </p>
+                                                    <p class="footer_text">
+                                                        <b>Wednesday Communion Service: </b>
+                                                        <span class="">6pm – 7:30pm</span>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- ?COPYRIGHT SECTION -->
+
+                                        <div class="Copyright_footer  text-white pt-5 z-3 d-lg-block  d-none">
+                                            <div
+                                                class="about_foot_inner d-flex align-items-center justify-content-center flex-column ">
+                                                <div class="">Copyright © - LIVING FAITH CHURCH WORLDWIDE <br>
+                                                    INTERNATIONAL
+                                                </div>
+                                                
+
+                                                <nav class="nav pt-4 copyright_nav">
+                                                    <a class="nav-link" href="https://www.facebook.com/LFCOVWOR/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-facebook-f"></i>
+                                                    </a>
+
+                                                    <a class="nav-link" href="https://www.twitter.com/lfcovwor/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-twitter"></i>
+                                                    </a>
+                                                    <a class="nav-link" href="https://www.youtube.com/@lfcovwor"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-youtube"></i>
+                                                    </a>
+
+                                                    <a class="nav-link" href="https://www.instagram.com/lfcovwor/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-instagram"></i>
+                                                    </a>
+                                                </nav>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white text-start">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">join our newsletter</h5>
+                                            <div class="rounded- border-0 card mt-3">
+                                                <div class="card-body p-0 ">
+                                                    <div class="p-3">
+                                                        <h5 class="text-center">Subscribe To Our Email</h5>
+                                                        <p class="footer_text text-start">
+                                                            Subscribe to Winners' Chapel International Ovwor mailing
+                                                            list to receive announcements by email at any time. Its
+                                                            completely
+                                                            spam free and you can opt out at any time!
+                                                        </p>
+                                                    </div>
+
+
+                                                    <svg class="zigzag" xmlns="http://www.w3.org/2000/svg"
+                                                        viewBox="0 0 100 10" preserveAspectRatio="none">
+                                                        <polygon fill="#6c757d"
+                                                            points="0,10 5,6 10,10 15,6 20,10 25,6 30,10 35,6 40,10 45,6 50,10 55,6 60,10 65,6 70,10 75,6 80,10 85,6 90,10 95,6 100,10" />
+                                                    </svg>
+
+
+                                                    <div class="subscribe-form rounded-bottom-2">
+                                                        <form action="#" method="post">
+
+                                                            <div class="mb-2">
+                                                                <input type="email" class="form-control"
+                                                                    placeholder="Email">
+                                                            </div>
+                                                            <div class="mb-2">
+                                                                <button type="submit"
+                                                                    class="btn btn-danger w-100">SUBSCRIBE!</button>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                </div>
+
+
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ?COPYRIGHT SECTION -->
+                            <div class="Copyright_footer text-white pt-5 z-3  d-lg-none d-md-block">
+                                <div
+                                    class="about_foot_inner d-flex align-items-center justify-content-center flex-column ">
+                                    <div class="">Copyright © - LIVING FAITH CHURCH WORLDWIDE <br> INTERNATIONAL
+                                    </div>
+
+                                    <nav class="nav pt-4 copyright_nav">
+                                        <a class="nav-link" href="https://www.facebook.com/LFCOVWOR/" target="_blank">
+                                            <i class="fa-brands fa-facebook-f"></i>
+                                        </a>
+
+                                        <a class="nav-link" href="https://www.twitter.com/lfcovwor/" target="_blank">
+                                            <i class="fa-brands fa-twitter"></i>
+                                        </a>
+                                        <a class="nav-link" href="https://www.youtube.com/@lfcovwor" target="_blank">
+                                            <i class="fa-brands fa-youtube"></i>
+                                        </a>
+
+                                        <a class="nav-link" href="https://www.instagram.com/lfcovwor/" target="_blank">
+                                            <i class="fa-brands fa-instagram"></i>
+                                        </a>
+                                    </nav>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </blockquote>
+    </section>
+
+
+    <!-- ? WHATSAPP CHAT -->
+    <div class="fixed-bottom">
+        <div class="chat_chat"
+            onclick="window.open('https://wa.me/+2348028619146?text=I\'m%20interested%20in%20your%20church%20service', '_blank')">
+            <i class="bi bi-chat-heart"></i>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+
+
+    <script>
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            const scrollTrigger = 300; // px from top when navbar should change
+
+            if (window.scrollY >= scrollTrigger) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+
+
+<!-- FUNCTION TO SWITCH BETWEEN LOGIN AND SIGNUP FORMS AND OPEN MODAL  -->
+<script>
+
+    const modal = document.getElementById('loginModal');
+    const loginCard = document.querySelector('.login-card');
+    const signupCard = document.querySelector('.signup-card');
+
+    // Open login modal
+    document.getElementById('btnOpenLoginForm').addEventListener('click', (e) => {
+        e.preventDefault();
+        modal.style.display = 'flex';
+        document.body.classList.add('modal-open');
+        loginCard.style.display = 'block';
+        signupCard.style.display = 'none';
+    });
+
+    // Switch to signup
+    document.getElementById('switchToSignup').addEventListener('click', (e) => {
+        e.preventDefault();
+        loginCard.style.display = 'none';
+        signupCard.style.display = 'block';
+    });
+
+    // Switch to login
+    document.getElementById('switchToLogin').addEventListener('click', (e) => {
+        e.preventDefault();
+        signupCard.style.display = 'none';
+        loginCard.style.display = 'block';
+    });
+
+    // Close modal
+    document.querySelectorAll('.close-modal').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault(); // Stop default link behavior
+            modal.style.display = 'none';
+            document.body.classList.remove('modal-open');
+            loginCard.style.display = 'none';
+            signupCard.style.display = 'none';
+        });
+    });
+
+    
+    // const modal = document.getElementById('loginModal');
+    // const loginCard = document.querySelector('.login-card');
+    // const signupCard = document.querySelector('.signup-card');
+
+    // document.getElementById('btnOpenLoginForm').addEventListener('click', () => {
+    //     modal.style.display = 'flex';
+    //     document.body.classList.add('modal-open');
+    //     loginCard.style.display = 'block';
+    //     signupCard.style.display = 'none';
+    // });
+
+    // document.querySelectorAll('.close-modal').forEach(btn => {
+    //     btn.addEventListener('click', () => {
+    //         modal.style.display = 'none';
+    //         document.body.classList.remove('modal-open');
+    //     });
+    // });
+
+    // document.getElementById('switchToSignup').addEventListener('click', (e) => {
+    //     e.preventDefault();
+    //     loginCard.style.display = 'none';
+    //     signupCard.style.display = 'block';
+    // });
+
+    // document.getElementById('switchToLogin').addEventListener('click', (e) => {
+    //     e.preventDefault();
+    //     signupCard.style.display = 'none';
+    //     loginCard.style.display = 'block';
+    // });
+
+    // document.querySelectorAll('.close-modal').forEach(btn => {
+    //     btn.addEventListener('click', () => {
+    //         modal.style.display = 'none';
+    //         document.body.classList.remove('modal-open');
+    //     });
+    // });
+    
+
+    // document.getElementById('btnOpenLoginForm').addEventListener('click', (e) => {
+    //     e.preventDefault(); // Prevent page refresh if inside form
+    //     modal.style.display = 'flex';
+    //     document.body.classList.add('modal-open');
+    //     loginCard.style.display = 'block';
+    //     signupCard.style.display = 'none';
+    // });
+</script>
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

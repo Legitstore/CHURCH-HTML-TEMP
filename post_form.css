@@ -1,0 +1,14 @@
+
+.post_form{
+    background-image: url('images/give.jpg');
+    overflow: hidden;
+    height: 100vh;
+}
+article{
+    top: 10vh;
+    position: relative;
+    height: 100vh;
+    z-index: 3;
+    overflow: hidden;
+    /* background: #000; */
+}

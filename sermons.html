@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sermons</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <!-- BOOSTRAP ICON CDN -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Plyr CSS -->
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css" />
+
+
+
+
+    <!-- CUSTOM CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="giving.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="sermons.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="prayer_request.css">
+    <style>
+        .sermon-section {
+            /* max-height: 0; */
+            overflow: hidden;
+            transition: 0.5s ease;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- EDIT MODAL SECTION -->
+    <div class="modal" id="audioModal">
+        <div class="card m-auto  modal-card border-0 rounded-0 shadow">
+            <div class="d-flex align-items-center justify-content-between card-header">
+                <h3 class="">Edit Details</h3>
+                
+                <button type="button" class="btn btn-danger btn-sm  px-4 close-modal">
+                    <span class="bi bi-x-lg"></span>
+                </button>
+                
+            </div>
+            <div class="card-body">
+                <div class="card-body">
+                    <form id="audioFrom" method="post">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque consectetur eligendi eveniet, doloribus minus autem voluptatum. Reiciendis consequatur aperiam beatae voluptate doloribus unde facilis inventore. Voluptatibus facilis aperiam assumenda odit!
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom_navbar about_nav fixed-top z-3">
+        <div class="container-lg">
+            <a class="navbar-brand" href="index.html">
+                <div class="d-flex align-items-center">
+                    <img src="images/lfc_logo.png" class="logo_img d-none d-md-block">
+                    <div class="d-flex flex-column">
+                        <span class="logo_text">winners' chapel int'l</span>
+                        <span class="logo_text" style="margin-top: -13px;">ovwor</span>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="custom_icon text-uppercase fs-6 fw-bold p-2 rounded-2">
+                    Menu
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <li><a class="dropdown-item" href="about.html">Ministry Ovwor</a></li>
+                            <li><a class="dropdown-item" href="ministry.html">Ministry Int'l</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">The Mandate</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="sermons.html">Media Center</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Giving
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <!-- <li><a class="dropdown-item" href="#">Charity</a></li> -->
+                            <li><a class="dropdown-item" href="giving.html">Online Giving</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">Wofbi</a>
+                    </li> -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ? ABOUT SECTION -->
+    <section class="about sermons" id="about">
+
+        <div class="sunday_sermon">
+            <h1 class="display-3 fw-bolder" >Sunday Sermon</h1>
+            <p class="text-capitalize">
+                Listen to our latest sermons and teachings from our church services. Stay tune and remain bless...
+            </p>
+        </div>
+        
+        
+
+        <div class="overlay"></div>
+        <blockquote class="">
+
+            <div class="py-3 text-center text-uppercase " style="background: #ccc;">
+                <div class="about_inner text-center">
+                    <h1 class="text-uppercase fw-bold">Audio Sermons</h1>
+                </div>
+            </div>
+
+
+
+            <div class="container-lg pt-3 ">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12 col-10">
+
+                        <div class="row g-3 border-bottom pt-3 mb-3">
+                            <!-- ! ONE -->
+                            <div class="col-lg-3 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card mb-3 bg-transparent rounded-0" id="sermonSelector">
+                                    <div class="row">
+                                        <div
+                                            class="col-2 audio_border d-flex align-items-center justify-content-center">
+                                            <div class="bi bi-plus fs-2 ps-2"></div>
+                                            <div class="bi bi-dash fs-2 ps-2" style="display: none;"></div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="card-body">
+                                                <div class="btn-group mt-3">
+                                                    <a href="#" class="btn btn-secondary badge" id="audioBtn">Edit</a>
+                                                    <a href="#" class="btn btn-danger badge">Delete</a>
+                                                </div>
+                                                <div class="fw-bold text-uppercase">
+                                                    <span class="audio_title">enough is enough</span>
+                                                    <span class="timestamp">- 8th june 2025</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- THE AUDIO SECTION -->
+                                <div class="card bg-transparent sermon-section border-0">
+
+                                    <div class="overflow-hidden w-100 bg-danger rounded-2" style="height: 120px; ">
+                                        <img src="images/2025_BANNER-11.jpg" alt="" class="w-100 h-100"
+                                            style="object-fit: cover;">
+                                    </div>
+                                    <div class="card-body px-0">
+
+
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ! TWO -->
+                            <div class="col-lg-3 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card mb-3 bg-transparent rounded-0" id="sermonSelector">
+                                    <div class="row">
+                                        <div
+                                            class="col-2 audio_border d-flex align-items-center justify-content-center">
+                                            <div class="bi bi-plus fs-2 ps-2"></div>
+                                            <div class="bi bi-dash fs-2 ps-2" style="display: none;"></div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="card-body">
+                                                <div class="fw-bold text-uppercase">
+                                                    <span class="audio_title" style="line-height: 10px;">covenant day of
+                                                        settlement</span>
+                                                    <span class="timestamp">- 1st june 2025</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- THE AUDIO SECTION -->
+                                <div class="card bg-transparent sermon-section border-0">
+
+                                    <div class="overflow-hidden w-100 bg-danger rounded-2" style="height: 120px; ">
+                                        <img src="images/section-bg.jpg" alt="" class="w-100 h-100"
+                                            style="object-fit: cover;">
+                                    </div>
+                                    <div class="card-body px-0">
+
+
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ! THREE -->
+                            <div class="col-lg-3 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card mb-3 bg-transparent rounded-0" id="sermonSelector">
+                                    <div class="row">
+                                        <div
+                                            class="col-2 audio_border d-flex align-items-center justify-content-center">
+                                            <div class="bi bi-plus fs-2 ps-2"></div>
+                                            <div class="bi bi-dash fs-2 ps-2" style="display: none;"></div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="card-body">
+                                                <div class="fw-bold text-uppercase">
+                                                    <span class="audio_title" style="line-height: 10px;">encounter with
+                                                        destiny</span>
+                                                    <span class="timestamp">- 25th may 2025</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- THE AUDIO SECTION -->
+                                <div class="card bg-transparent sermon-section border-0">
+
+                                    <div class="overflow-hidden w-100 bg-danger rounded-2" style="height: 120px; ">
+                                        <img src="images/web-banner.jpg" alt="" class="w-100 h-100"
+                                            style="object-fit: cover;">
+                                    </div>
+                                    <div class="card-body px-0">
+
+
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ! FOUR -->
+                            <div class="col-lg-3 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card mb-3 bg-transparent rounded-0" id="sermonSelector">
+                                    <div class="row">
+                                        <div
+                                            class="col-2 audio_border d-flex align-items-center justify-content-center">
+                                            <div class="bi bi-plus fs-2 ps-2"></div>
+                                            <div class="bi bi-dash fs-2 ps-2" style="display: none;"></div>
+                                        </div>
+                                        <div class="col-10">
+                                            <div class="card-body">
+                                                <div class="fw-bold text-uppercase">
+                                                    <span class="audio_title" style="line-height: 10px;">
+                                                        breaking generational curses
+                                                    </span>
+                                                    <span class="timestamp">- 18th may 2025</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- THE AUDIO SECTION -->
+                                <div class="card bg-transparent sermon-section border-0">
+
+                                    <div class="overflow-hidden w-100 bg-danger rounded-2" style="height: 120px; ">
+                                        <img src="images/img7.jpg" alt="" class="w-100 h-100"
+                                            style="object-fit: cover;">
+                                    </div>
+                                    <div class="card-body px-0">
+
+
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+                                        <div class="text-center audio_section">
+                                            <h6 class="text-capitalize fw-bold audio_text">
+                                                Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                                Nicolas Udoh
+                                            </h6>
+
+                                            <div class="audio-wrapper">
+                                                <audio controls class="player w-100">
+                                                    <source src="videos/Sermon.m4a" type="audio/mpeg">
+                                                    Your browser does not support the audio element.
+                                                </audio>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ?VIDEO  CLIPS -->
+            <div class="py-3 text-center text-uppercase mt-5" style="background: #ccc;">
+                <div class="about_inner text-center">
+                    <h1 class="text-uppercase fw-bold">YouTube Video Clips</h1>
+                </div>
+            </div>
+
+            <div class="container-lg pt-3 ">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12 col-10">
+                        <div class="row g-3  pt-3 mb-3">
+                            <div class="col-lg-4 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card bg-transparent video_sermon border-"
+                                    onclick="window.open('',  '_blank')">
+                                    <div class="overflow-hidden w-100 bg-dark rounded-top-2 rounded-bottom-0"
+                                        style="height: 150px; ">
+                                        <video class="h-100 w-100 " autoplay muted loop playsinline
+                                            style="object-fit: cover;">
+                                            <source src="videos/video4.mp4" type="video/mp4" />
+                                        </video>
+                                    </div>
+                                    <div class="text-center p-3">
+                                        <h6 class="text-capitalize fw-bold audio_text">
+                                            Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                        </h6>
+                                        <a href="#" class="btn btn-outline-danger" target="_blank">Watch Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card bg-transparent video_sermon border-"
+                                    onclick="window.open('',  '_blank')">
+                                    <div class="overflow-hidden w-100 bg-dark rounded-top-2 rounded-bottom-0"
+                                        style="height: 150px; ">
+                                        <video class="h-100 w-100 " autoplay muted loop playsinline
+                                            style="object-fit: cover;">
+                                            <source src="videos/video5.mp4" type="video/mp4" />
+                                        </video>
+                                    </div>
+                                    <div class="text-center p-3">
+                                        <h6 class="text-capitalize fw-bold audio_text">
+                                            Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                        </h6>
+                                        <a href="#" class="btn btn-outline-danger" target="_blank">Watch Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 col-sm-12 mb-3" style="cursor: pointer;">
+                                <div class="card bg-transparent video_sermon border-"
+                                    onclick="window.open('',  '_blank')">
+                                    <div class="overflow-hidden w-100 bg-dark rounded-top-2 rounded-bottom-0"
+                                        style="height: 150px; ">
+                                        <video class="h-100 w-100 " autoplay muted loop playsinline
+                                            style="object-fit: cover;">
+                                            <source src="videos/video6.mp4" type="video/mp4" />
+                                        </video>
+                                    </div>
+                                    <div class="text-center p-3">
+                                        <h6 class="text-capitalize fw-bold audio_text">
+                                            Unveiling The Mystery Of Financial Fortune in the kingdom Pt 1A Pst
+                                        </h6>
+                                        <a href="#" class="btn btn-outline-danger" target="_blank">Watch Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <!-- !ABOUT FOOTER -->
+            <div class="about_footer">
+                <div class="container-lg">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-12 col-md-10 col-sm-11">
+
+                            <div class="row mt-5">
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white ">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">usueful link</h5>
+                                            <div class="mt-3 about_foot">
+                                                <nav class="nav flex-column">
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        Winners’ Chapel Int'l Ovwor
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        international headquarters
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        bishop david oyedepo
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        bishop david abioye
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        paster faith a. oyedepo
+                                                    </a>
+                                                    <a class="nav-link" href="#" target="_blank">
+                                                        <span class="link-deco"></span>
+                                                        downloads
+                                                    </a>
+
+                                                </nav>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white text-start">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">contact info</h5>
+                                            <div class="mt-3">
+                                                <div class="d-flex flex-column">
+                                                    <p class="footer_text">
+                                                        <b>Address:</b>
+                                                        <span class="">Oleh-Okpari-Warri Rd Ovwo, Delta</span>
+                                                    </p>
+                                                    <p class="footer_text">
+                                                        <b>Phone:</b>
+                                                        <span class=""> 2347012345678</span>
+                                                    </p>
+                                                    <h5 class="fw-bold">Worship with us on:</h5>
+                                                    <p class="footer_text">
+                                                        <b>Sunday Service: </b>
+                                                        <span class="">9am</span>
+                                                    </p>
+                                                    <p class="footer_text">
+                                                        <b>Wednesday Communion Service: </b>
+                                                        <span class="">6pm – 7:30pm</span>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- ?COPYRIGHT SECTION -->
+                                        <div class="Copyright_footer text-white pt-5 z-3 d-lg-block  d-none">
+                                            <div
+                                                class="about_foot_inner d-flex align-items-center justify-content-center flex-column ">
+                                                <div class="">Copyright © - LIVING FAITH CHURCH WORLDWIDE <br>
+                                                    INTERNATIONAL
+                                                </div>
+
+                                                <nav class="nav pt-4 copyright_nav">
+                                                    <a class="nav-link" href="https://www.facebook.com/LFCOVWOR/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-facebook-f"></i>
+                                                    </a>
+
+                                                    <a class="nav-link" href="https://www.twitter.com/lfcovwor/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-twitter"></i>
+                                                    </a>
+                                                    <a class="nav-link" href="https://www.youtube.com/@lfcovwor"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-youtube"></i>
+                                                    </a>
+
+                                                    <a class="nav-link" href="https://www.instagram.com/lfcovwor/"
+                                                        target="_blank">
+                                                        <i class="fa-brands fa-instagram"></i>
+                                                    </a>
+                                                </nav>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-4 col-md-6 col-sm-12">
+                                    <div class="card bg-transparent border-0 text-white text-start">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-capitalize">join our newsletter</h5>
+                                            <div class="rounded- border-0 card mt-3">
+                                                <div class="card-body p-0 ">
+                                                    <div class="p-3">
+                                                        <h5 class="text-center">Subscribe To Our Email</h5>
+                                                        <p class="footer_text text-start">
+                                                            Subscribe to Winners' Chapel International Ovwor mailing
+                                                            list to receive announcements by email at any time. Its
+                                                            completely
+                                                            spam free and you can opt out at any time!
+                                                        </p>
+                                                    </div>
+
+
+                                                    <svg class="zigzag" xmlns="http://www.w3.org/2000/svg"
+                                                        viewBox="0 0 100 10" preserveAspectRatio="none">
+                                                        <polygon fill="#6c757d"
+                                                            points="0,10 5,6 10,10 15,6 20,10 25,6 30,10 35,6 40,10 45,6 50,10 55,6 60,10 65,6 70,10 75,6 80,10 85,6 90,10 95,6 100,10" />
+                                                    </svg>
+
+
+                                                    <div class="subscribe-form rounded-bottom-2">
+                                                        <form action="#" method="post">
+
+                                                            <div class="mb-2">
+                                                                <input type="email" class="form-control"
+                                                                    placeholder="Email">
+                                                            </div>
+                                                            <div class="mb-2">
+                                                                <button type="submit"
+                                                                    class="btn btn-danger w-100">SUBSCRIBE!</button>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                </div>
+
+
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ?COPYRIGHT SECTION -->
+                            <div class="Copyright_footer text-white pt-5 z-3  d-lg-none d-md-block">
+                                <div
+                                    class="about_foot_inner d-flex align-items-center justify-content-center flex-column ">
+                                    <div class="">Copyright © - LIVING FAITH CHURCH WORLDWIDE <br> INTERNATIONAL
+                                    </div>
+
+                                    <nav class="nav pt-4 copyright_nav">
+                                        <a class="nav-link" href="https://www.facebook.com/LFCOVWOR/" target="_blank">
+                                            <i class="fa-brands fa-facebook-f"></i>
+                                        </a>
+
+                                        <a class="nav-link" href="https://www.twitter.com/lfcovwor/" target="_blank">
+                                            <i class="fa-brands fa-twitter"></i>
+                                        </a>
+                                        <a class="nav-link" href="https://www.youtube.com/@lfcovwor" target="_blank">
+                                            <i class="fa-brands fa-youtube"></i>
+                                        </a>
+
+                                        <a class="nav-link" href="https://www.instagram.com/lfcovwor/" target="_blank">
+                                            <i class="fa-brands fa-instagram"></i>
+                                        </a>
+                                    </nav>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </blockquote>
+    </section>
+
+
+    <!-- ? WHATSAPP CHAT -->
+    <div class="fixed-bottom">
+        <div class="chat_chat"
+            onclick="window.open('https://wa.me/+2348028619146?text=I\'m%20interested%20in%20your%20church%20service', '_blank')">
+            <i class="bi bi-chat-heart"></i>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+
+
+
+ <!-- FUNCTION TO OPEN EDIT MODAL  -->
+  
+ <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const modal = document.getElementById('audioModal');
+
+        // Open modal
+        document.querySelectorAll('#audioBtn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                modal.style.display = 'flex';
+                document.body.classList.add('modal-open');
+            });
+        });
+
+        // Close modal
+        document.querySelectorAll('.close-modal').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                modal.style.display = 'none';
+                document.body.classList.remove('modal-open');
+            });
+        });
+    });
+</script>
+
+    <script>
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            const scrollTrigger = 300; // px from top when navbar should change
+
+            if (window.scrollY >= scrollTrigger) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <!-- ? TOGGLE SERMON SECTION -->
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const selectors = document.querySelectorAll('#sermonSelector');
+
+            selectors.forEach(function (selector) {
+                selector.addEventListener('click', function () {
+                    const sermonSection = this.nextElementSibling;
+
+                    // Get the plus and dash icons
+                    const plusIcon = this.querySelector('.bi-plus');
+                    const dashIcon = this.querySelector('.bi-dash');
+
+                    // Toggle open class
+                    if (sermonSection.classList.contains('open')) {
+                        sermonSection.classList.remove('open');
+                        this.classList.remove('active');
+
+                        // Show plus, hide dash
+                        plusIcon.style.display = 'block';
+                        dashIcon.style.display = 'none';
+                    } else {
+                        sermonSection.classList.add('open');
+                        this.classList.add('active');
+
+                        // Show dash, hide plus
+                        plusIcon.style.display = 'none';
+                        dashIcon.style.display = 'block';
+                    }
+                });
+            });
+        });
+    </script>
+
+
+
+
+
+    <!-- Plyr JS -->
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const players = Plyr.setup('.player');
+        });
+    </script>
+
+
+
+    <!-- ! TO STOP THE CURRENT AUDIO PLAYING AND PLAY THE ONE YOU CLICKED ON -->
+    <script>
+        // document.addEventListener("DOMContentLoaded", function () {
+        //     const audios = document.querySelectorAll('audio');
+
+        //     audios.forEach(function (audio) {
+        //         audio.addEventListener('play', function () {
+        //             audios.forEach(function (otherAudio) {
+        //                 if (otherAudio !== audio) {
+        //                     otherAudio.pause(); // stop any other playing audio
+        //                 }
+        //             });
+        //         });
+        //     });
+        // });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const players = Plyr.setup('.player', {
+                controls: ['play', 'progress', 'current-time', 'mute', 'volume', 'settings'],
+            });
+
+            // Prevent multiple audios from playing
+            players.forEach(player => {
+                player.on('play', () => {
+                    players.forEach(other => {
+                        if (other !== player) {
+                            other.pause();
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+
+    <!-- <script>
+        const player = new Plyr('.player', {
+            controls: ['play', 'progress', 'current-time', 'mute', 'volume', 'settings'],
+        });
+    </script> -->
+
+
+
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

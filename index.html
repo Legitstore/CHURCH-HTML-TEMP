@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <!-- BOOSTRAP ICON CDN -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- FONT AWESOME CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CUSTOM CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="giving.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="sermons.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="prayer_request.css">
+</head>
+
+<body>
+
+    <!-- LOGGING SECTION -->
+    <div class="modal" id="loginModal">
+        <div class="card m-auto login-card modal-card border-0 rounded-0 shadow ">
+            <div class="d-flex align-items-center justify-content-between card-header">
+                <h3 class="">Login Details</h3>
+                <a href="javascript:void(0);" onclick="window.history.back();" class="btn btn-sm btn-danger  px-4 close-modal">
+                    <span class="bi bi-x-lg"></span>
+                </a>
+            </div>
+            <div class="card-body">
+                <div class="card-body">
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <span>Username</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your username" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+
+                        <div class="mb-3 w-100">
+                            <button type="submit" class="w-100 btn btn-secondary">
+                                Login
+                            </button>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-secondary">
+                                Don't have an account? 
+                                <a href="#" class="" id="switchToSignup">Sign Up</a>
+                            </span>
+                            <a href="" class="float-end" onclick="event.stopPropagation();">Forget Password</a>
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="card m-auto signup-card modal-card border-0 rounded-0 shadow d-none">
+            <div class="d-flex align-items-center justify-content-between card-header">
+                <h3 class="">Sign Up</h3>
+                <a href="javascript:void(0);" onclick="window.history.back();" class="btn btn-sm btn-danger  px-4">
+                    <span class="bi bi-x-lg"></span>
+                </a>
+            </div>
+            <div class="card-body">
+                <div class="card-body">
+                    <form action="#" method="post">
+                        <div class="mb-3">
+                            <span>First Name</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your first name" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Last Name</span>
+                            <input type="text" class="form-control border-secondary" name="username"
+                                placeholder="Enter your first name" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+                        <div class="mb-3">
+                            <span>retype Password</span>
+                            <input type="password" class="form-control border-secondary" name="password"
+                                placeholder="Enter your password" required>
+                        </div>
+
+                        <div class="mb-3 w-100">
+                            <button type="submit" class="w-100 btn btn-secondary">
+                                Create Account
+                            </button>
+                        </div>
+                        <div class="mb-3">
+                            <span class="text-secondary">
+                                Already have an account? 
+                                <a href="#" class="" id="switchToLogin">Login</a>
+                            </span>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent custom_navbar fixed-top z-3">
+        <div class="container-lg">
+            <a class="navbar-brand" href="index.html">
+                <div class="d-flex align-items-center">
+                    <img src="images/lfc_logo.png" class="logo_img d-none d-md-block">
+                    <div class="d-flex flex-column">
+                        <span class="logo_text">winners' chapel int'l</span>
+                        <span class="logo_text" style="margin-top: -13px;">ovwor</span>
+                    </div>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="custom_icon text-uppercase fs-6 fw-bold p-2 rounded-2">
+                    Menu
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <li><a class="dropdown-item" href="about.html">Ministry Ovwor</a></li>
+                            <li><a class="dropdown-item" href="ministry.html">Ministry Int'l</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">The Mandate</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="sermons.html">Media Center</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Giving
+                            <i class="bi bi-caret-down-fill"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                            <!-- <li><a class="dropdown-item" href="#">Charity</a></li> -->
+                            <li><a class="dropdown-item" href="giving.html">Online Giving</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="#">Wofbi</a>
+                    </li> -->
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="post_forms.html">Post Forms</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" id="btnOpenLoginForm"  href="">Login Forms</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dashboard.html">Admin Dashboard</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ? CAROUSEL -->
+    <div id="carouselExampleAutoplaying" class="carousel slide z-1 custom_carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="4000">
+                <video class="d-block w-100 " autoplay muted loop playsinline>
+                    <source src="videos/video4.mp4" type="video/mp4" />
+                </video>
+                <div class="carousel-caption">
+                    <h2 class="carousel_text bounce-letters">
+                        Welcome To
+                    </h2>
+                    <h2 class="text-warning animated_text delay-1 carousel_text" style="letter-spacing: 2px;">
+                        living faith church A.K.A (winners chapel) ovwor
+                    </h2> 
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+                <video class="d-block w-100 caro_hei" autoplay muted loop playsinline>
+                    <source src="videos/video5.mp4" type="video/mp4" />
+                </video>
+                <div class="carousel-caption">
+                    <h2 class="carousel_text bounce-letters">
+                        Were God
+                    </h2>
+                    <h2 class="text-warning animated_text delay-1 carousel_text">
+                        is changing little story to testimonies
+                    </h2>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-bs-interval="3000">
+                <video class="d-block w-100 caro_hei" autoplay muted loop playsinline>
+                    <source src="videos/video6.mp4" type="video/mp4" />
+                </video>
+                <div class="carousel-caption">
+                    <h2 class="carousel_text bounce-letters">
+                        Join Us
+                    </h2>
+                    <h2 class="text-warning animated_text delay-1 carousel_text">
+                        today and be a partaker of god's blessings
+                    </h2>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- ? FOOTER -->
+    <footer class="fixed-bottom">
+        <div class="d-flex align-items-center justify-content-center  py-3">
+            <div class="mx-2">
+                <a href="" onclick="openMiniBrowser()" class="btn-lg btn foot_btn border-0 btn-danger rounded-1">Prayer Request</a>
+            </div>
+            <div class="mx-2">
+                <a href="contact.html" class="btn-lg btn foot_btn border-0  btn-danger rounded-1">Plan to Visit</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ? WHATSAPP CHAT -->
+    <div class="fixed-bottom">
+        <div class="chat_chat"
+            onclick="window.open('https://wa.me/+2348028619146?text=I\'m%20interested%20in%20your%20church%20service', '_blank')">
+            <i class="bi bi-chat-heart"></i>
+        </div>
+    </div>
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+
+    <script>
+        document.querySelectorAll('.bounce-letters').forEach(el => {
+            const text = el.textContent.trim();
+            el.textContent = ''; // Clear old text
+
+            [...text].forEach((char, i) => {
+                const span = document.createElement('span');
+                span.innerHTML = (char === ' ') ? '&nbsp;' : char;
+                span.style.display = 'inline-block';
+                span.style.animation = 'bounceFromTop 0.6s ease-out both';
+                span.style.animationDelay = `${i * 0.05}s`;
+                el.appendChild(span);
+            });
+        });
+
+    </script>
+
+
+<!-- <a href="#" onclick="openMiniBrowser()">Verify Now</a> -->
+
+<script>
+function openMiniBrowser() {
+    window.open(
+        'request.html',       // URL to open
+        'MiniBrowser',               // Window name
+        'width=500,height=600,top=100,left=200,resizable=yes,scrollbars=yes' // Features
+    );
+}
+
+</script>
+
+
+</body>
+
+</html>

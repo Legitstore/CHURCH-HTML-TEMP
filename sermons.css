@@ -1,0 +1,76 @@
+.sermons{
+    background-image: url('images/give.jpg');
+    background-attachment:fixed;
+}
+.sunday_sermon{
+    position: absolute;
+    top: 30%;
+    left: 49%;
+    transform: translateX(-49%);
+    text-align: center;
+    color: #fff;
+    z-index: 100;
+}
+.sermon-section {
+    max-height: 0;
+    overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    transition: clip-path 0.9s ease, max-height 0.5s ease;
+}
+
+.sermon-section.open {
+    max-height: 1000px; 
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+
+.audio_border{
+    border-right: 1px solid #ccc;
+}
+
+#sermonSelector.active {
+    border: 2px solid red; 
+}
+.audio_title, .timestamp{
+    color: #000;
+}
+
+#sermonSelector.active .audio_title,
+#sermonSelector.active .timestamp{
+    color: #ff0000;
+}
+
+#sermonSelector.active .audio_border{
+    border-right: 2px solid red;
+    color: #ff0000;
+}
+
+
+.plyr--audio .plyr__controls {
+    background-color: #ddd !important; 
+    border-radius: 8px; 
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.plyr__progress {
+    flex: 1; 
+}
+
+.plyr__volume {
+    flex: 0.5; 
+}
+
+.video_sermon:hover{
+    /* border: 2px solid #ddd; */
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+/* .video_sermon:hover{
+    box-shadow: 0 5px 10px rbga(0,0,0,0.2);
+} */
+
+
+
